@@ -8,7 +8,7 @@ MP4.
 
 Módulo `video-generativo`, página **Estúdio generativo** em `127.0.0.1:8869`. Antes morava em `generativo/` do
 [meu-bot-video](https://github.com/diegofornalha/meu-bot-video); o histórico veio junto. A
-[Folha de quadros](https://github.com/diegofornalha/meu-bot-video-folhas) usa a cena e as fotos daqui.
+[Folha de quadros](https://github.com/meu-bot-modulos/meu-bot-video-folhas) usa a cena e as fotos daqui.
 
 ## Instalar colando o link
 
