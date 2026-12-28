@@ -13,7 +13,7 @@ Módulo `video-generativo`, página **Estúdio generativo** em `127.0.0.1:8869`.
 ## Instalar colando o link
 
 1. No meu-bot, abra **Módulos › Meus módulos › Importar pelo link**.
-2. Cole `https://github.com/diegofornalha/meu-bot-video-generativo`.
+2. Cole `https://github.com/meu-bot-modulos/meu-bot-video-generativo`.
 3. Confira a prévia (nome, descrição, requisitos, porta 8869, versão e commit) e clique em **Instalar**.
 4. Abra o **Estúdio generativo**, escreva o que o vídeo deve mostrar, escolha o motor e clique em Criar o vídeo.
 
@@ -28,7 +28,7 @@ motor Sprite stacking precisa de Python 3.9 ou mais novo (o primeiro vídeo cria
 ## Rodar pelo terminal
 
 ```sh
-git clone https://github.com/diegofornalha/meu-bot-video-generativo
+git clone https://github.com/meu-bot-modulos/meu-bot-video-generativo
 cd meu-bot-video-generativo
 sh modulo-generativo/instalar.sh          # sobe o Estúdio em http://127.0.0.1:8869
 sh modulo-generativo/testar.sh            # termina em teste=ok
