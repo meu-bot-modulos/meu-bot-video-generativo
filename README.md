@@ -1,5 +1,7 @@
 # meu-bot-video-generativo
 
+[![MBP 1](https://img.shields.io/badge/MBP-1-2f6feb)](https://github.com/meu-bot-modulos/meu-bot-protocol)
+
 O **Vídeo generativo** do [meu-bot](https://github.com/diegofornalha/meu-bot): um vídeo a partir de uma frase, gerado
 por código em doze motores: Three.js + 3DGS (cena 3D de gaussian splats), ASCII (a cena redesenhada em caracteres),
 pixel art (skill pixelcore), Combinado (a mesma cena passando por splats, ASCII e pixels), Sprite stacking (objetos em
